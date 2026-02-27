@@ -10,7 +10,7 @@ import {
 
 const productRouter = express.Router();
 
-productRouter.get("/products", getProducts);
+productRouter.get("/product", getProducts);
 productRouter.get("/products/:id", getProductById);
 productRouter.post("/products", insertProduct);
 productRouter.post("/products/many", insertManyProduct);

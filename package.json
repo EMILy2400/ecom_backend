@@ -13,7 +13,8 @@
   "license": "ISC",
   "dependencies": {
     "-": "^0.0.1",
-    "@prisma/client": "^6.17.1",
+    "@prisma/adapter-pg": "^7.0.1",
+    "@prisma/client": "^7.0.1",
     "bcryptjs": "^3.0.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
@@ -21,7 +22,7 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "nodemailer": "^7.0.10",
-    "prisma": "^6.17.1",
+    "prisma": "^7.0.1",
     "save-dev": "^0.0.1-security",
     "zod": "^4.1.12"
   },
